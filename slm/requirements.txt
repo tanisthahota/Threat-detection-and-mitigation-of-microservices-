@@ -1,0 +1,7 @@
+torch==2.2.0
+torchvision==0.15.2
+torchaudio==2.2.2
+kafka-python
+requests
+transformers
+peft
